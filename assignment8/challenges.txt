@@ -1,0 +1,15 @@
+Task 6:
+
+Challenges Faced & Solutions:
+
+1. Dynamic JavaScript Rendering: 
+   The BiblioCommons library catalog uses client-side rendering, which meant raw HTML scraping returned incomplete results.
+   - Solution: Implemented `time.sleep()` pauses after loading URLs to ensure elements fully render before querying the DOM.
+
+2. Multiple Authors for Single Titles:
+   Certain books listed multiple contributors in separate HTML anchor tags.
+   - Solution: Used Selenium's `find_elements` to capture all matching nodes into a Python list and concatenated them using `'; '.join()`.
+
+3. Complex CSS Class Names:
+   Elements used generated or multipart CSS class names, making exact string matches fragile.
+   - Solution: Leveraged XPath's `contains()` function (e.g., `contains(@class, 'cp-title')`) to reliably select targets across variable class attributes.

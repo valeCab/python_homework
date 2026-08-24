@@ -1,0 +1,5 @@
+Task 5: Ethical Web Scraping Questions 
+
+1. Restricted Sections: Wikipedia restricts administrative areas, user settings, edit/action endpoints, dynamic query interfaces, and special pages.
+2. Specific Rules for User-Agents: Yes, wikipedia specifies custom Disallow rules for specific crawlers and boots while defining general baseline guidelines under 'User-agent: *'.
+3. Purpose of robots.txt: The robots.txt file provides essential guidelines to automated web crawlers regarding which areas of a web server should not be indexed or accessed. Its primary purpose is to prevent web scrapers from overloading server bandwidth, protecting private user data, and ensuring that legitimate traffic is not disrupted. Respecting robotsl.txt promotes responsible internet citizenship and protects scrapers from taking actionsthat could lead to IP blocks or legal violations.
